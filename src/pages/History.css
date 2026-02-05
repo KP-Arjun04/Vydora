@@ -1,0 +1,80 @@
+/* Full dark background and layout correction */
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background-color: #0f172a;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.history-page {
+  background-color: #0f172a;
+  min-height: 100vh;
+  padding: 2rem;
+  padding-left: 240px; /* accounts for sidebar */
+  box-sizing: border-box;
+  color: white;
+  width: 100%;
+}
+
+.history-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.history-heading {
+  text-align: center;
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 2rem;
+}
+
+.no-history {
+  color: #cbd5e1;
+  font-size: 1.2rem;
+  text-align: center;
+  margin-top: 50px;
+}
+
+/* Grid layout for responsive cards */
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+/* Video Card Design */
+.video-card {
+  background-color: #172a45;
+  color: white;
+  padding: 16px;
+  border-radius: 16px;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.4);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.video-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6);
+}
+
+.video-card video {
+  border-radius: 10px;
+  margin-bottom: 12px;
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+/* Video text */
+.video-card h3 {
+  font-size: 1.15rem;
+  margin: 8px 0 4px;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+.video-card p {
+  font-size: 0.95rem;
+  color: #cbd5e1;
+}

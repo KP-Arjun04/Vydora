@@ -1,0 +1,39 @@
+.help-page {
+  background-color: #0f172a;
+  min-height: 100vh;
+  padding: 2rem 2rem 2rem 240px;
+  box-sizing: border-box;
+  color: white;
+}
+
+.help-container {
+  max-width: 900px;
+  margin: 0 auto;
+  background-color: #172a45;
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.5);
+}
+
+.help-heading {
+  text-align: center;
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 2rem;
+}
+
+.help-section {
+  margin-bottom: 1.8rem;
+}
+
+.help-section h3 {
+  font-size: 20px;
+  margin-bottom: 0.5rem;
+  color: #38bdf8;
+}
+
+.help-section p {
+  font-size: 16px;
+  color: #e2e8f0;
+  line-height: 1.6;
+}

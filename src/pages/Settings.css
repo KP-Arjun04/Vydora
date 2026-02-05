@@ -1,0 +1,70 @@
+.settings-page {
+  background-color: #0f172a;
+  min-height: 100vh;
+  padding: 2rem 2rem 2rem 240px; /* leave space for sidebar */
+  color: white;
+  box-sizing: border-box;
+}
+
+.settings-container {
+  max-width: 600px;
+  margin: 0 auto;
+  background-color: #172a45;
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+.settings-section {
+  margin-bottom: 2rem;
+}
+
+.settings-section h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.settings-section p {
+  font-size: 14px;
+  color: #cbd5e1;
+  margin-bottom: 15px;
+}
+
+.settings-section input {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  background-color: #1e293b;
+  color: white;
+  outline: none;
+}
+
+.settings-section button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.update-button {
+  background-color: #3b82f6;
+  color: white;
+}
+
+.update-button:hover {
+  background-color: #2563eb;
+}
+
+.delete-button {
+  background-color: #e63946;
+  color: white;
+}
+
+.delete-button:hover {
+  background-color: #c53030;
+}

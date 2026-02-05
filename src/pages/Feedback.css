@@ -1,0 +1,64 @@
+.feedback-page {
+  background-color: #0f172a;
+  min-height: 100vh;
+  padding: 2rem 2rem 2rem 240px; /* Respect sidebar */
+  box-sizing: border-box;
+  color: white;
+}
+
+.feedback-container {
+  max-width: 600px;
+  margin: 0 auto;
+  background-color: #172a45;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.5);
+}
+
+.feedback-heading {
+  font-size: 26px;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+  text-align: center;
+}
+
+.feedback-subtext {
+  color: #cbd5e1;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.feedback-form textarea {
+  width: 100%;
+  height: 150px;
+  padding: 1rem;
+  border-radius: 8px;
+  border: none;
+  resize: none;
+  margin-bottom: 1rem;
+  font-size: 1rem;
+  background-color: #1e293b;
+  color: white;
+}
+
+.feedback-form button {
+  width: 100%;
+  background-color: #3b82f6;
+  color: white;
+  padding: 10px;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.feedback-form button:hover {
+  background-color: #2563eb;
+}
+
+.thank-you-msg {
+  margin-top: 1rem;
+  color: #22c55e;
+  text-align: center;
+}
